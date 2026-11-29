@@ -3,8 +3,8 @@ name: model-a-proven-post
 category: make
 when: [think, make]
 description: Make a piece by starting from a post that already worked for a comparable account, keeping what made it work and changing everything else, then show the two side by side. Use for every piece except the 1-in-5 untested slot.
-version: 2
-last_reviewed: 2026-11-25
+version: 3
+last_reviewed: 2026-11-29
 ---
 
 # Model a proven post
@@ -56,7 +56,7 @@ The 1-in-5 untested slot is the exception. There, write `none: <what you are tes
 ## Checks before you call it done
 
 - The reference is a row in `work/outliers.md` with a link and a ratio.
-- You kept the mechanism, the shape and the size. No words, picture, story or look of theirs is in the piece.
+- You kept the mechanism, the shape and the size. Count it: our words or seconds are between half and double the reference's, the caption included. If not, say why on the review sheet. No words, picture, story or look of theirs is in the piece.
 - Beside our last published piece, the new one plainly belongs to the same channel.
 - The piece carries something only this channel has.
 - The review sheet shows the pair, and the experiment names the reference.
@@ -73,6 +73,8 @@ The 1-in-5 untested slot is the exception. There, write `none: <what you are tes
 - 2026-11-24: six pieces written without a reference all took the same shape: an imagined scene, a sensible adult, sensible advice. The owner called them bland and asked for this method.
 
 - 2026-11-25: two channels made pieces that did not look like their own published ones: one switched to flat vector art on a dark background, one rendered a realistic animal in place of its round cartoon character. This skill had said to keep the reference's look. Hence step 3 and the third block on the review sheet.
+
+- 2026-11-29: captions of about 300 characters were written under cards modelled on posts whose captions ran to about 5,000. The size line had been filled in for the picture only. The owner asked why the lesson was not followed. Hence the count in the checks.
 
 ## Results
 

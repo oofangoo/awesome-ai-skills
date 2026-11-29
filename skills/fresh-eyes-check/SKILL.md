@@ -4,8 +4,8 @@ category: check
 when: [check]
 every_piece: yes
 description: A second look at a finished piece by someone who did not make it. Use before anything ships.
-version: 5
-last_reviewed: 2026-11-25
+version: 7
+last_reviewed: 2026-11-29
 ---
 
 # Fresh-eyes check
@@ -29,7 +29,7 @@ Only these: the finished piece exactly as it will ship, the charter's voice and 
    - it has the same shape as the channel's last three pieces
    If there is a proven post beside it, say which of the two you would rather read, and the one thing theirs has that ours lacks.
 3. **Is it true?** Every fact, number and quote has a source you can open (`fact-check` skill). Nothing is invented.
-4. **Is it ours?** It sounds like the charter's voice. It breaks none of the charter's "never" lines. **It looks like ours:** put its first, middle and last frame beside two reference pieces from `look.md`, at phone size. Same art style, same characters, same colours and type? A piece that a follower would not know as ours gets `fix`, however good it is.
+4. **Is it ours?** It sounds like the charter's voice. It breaks none of the charter's "never" lines. **It looks like ours:** put its first, middle and last frame beside two reference pieces from `look.md`, at phone size. Same art style, same characters, same colours and type? A piece that a follower would not know as ours gets `fix`, however good it is. Name the two reference files you compared; a verdict that names none is not a check. Run the body checks in `make-image` step 9 on every person and animal: a figure that is stiff, blocky or does not join up gets `fix`.
 5. **Is it allowed?** No bait for likes or shares, nothing misleading, nothing copied: no sentence, picture or story taken from the proven post. AI-made content is labelled where the platform asks.
 6. **Does it read as written by someone who knows?** Flag these, and ask for a fact in their place. Swapping one word for another is not a fix:
    - details that sound exact but come from nowhere
@@ -37,7 +37,7 @@ Only these: the finished piece exactly as it will ship, the charter's voice and 
    - words that praise the piece itself: honest, simply, truly, powerful
    - "it is not X, it is Y" used as a habit
    - a clever last line that says nothing new
-7. **Does it work as shipped?** Open the real preview at phone size. Spelling. Crop. Captions match the sound. The sound is clear. Links open. Then scan for leftovers of the making, where one hit is a fix: an unfilled placeholder such as `[Name]`; an assistant's phrase such as "Here is the revised version"; raw `**` or `##` on a platform that shows them as typed; a link carrying an AI tool's tracking tag.
+7. **Does it work as shipped?** Open the real preview at phone size. **A video is watched, not sampled:** play the exported file once at normal speed with the sound off, then once with it on. A sheet of still frames hides shaking, a held pose and a joke that never lands. Then say in one line what happens and how it ends. If you cannot name the action and its payoff, it is a fix. Spelling. Crop. Captions match the sound. The sound is clear. Links open. Then scan for leftovers of the making, where one hit is a fix: an unfilled placeholder such as `[Name]`; an assistant's phrase such as "Here is the revised version"; raw `**` or `##` on a platform that shows them as typed; a link carrying an AI tool's tracking tag.
 8. **Is it one for the owner?** Brand deals, hostility, real disasters or victims, legal or medical claims: stop and send it to the owner.
 9. **Answer in this shape:**
 
@@ -65,6 +65,8 @@ Only these: the finished piece exactly as it will ship, the charter's voice and 
 
 ## Known problems
 
+- 2026-11-29: in two channels, videos passed a check made on still frames or on the brief. One shook when played; one stopped before its story ended; several had no visible joke or held one pose for most of their length. The owner sent back nine. Hence watching the export in step 7.
+- 2026-11-28: a card passed two rounds that checked only its sources and caption. Its people were drawn by a script and looked wrong; the owner called it below standard. Hence naming the two reference files, and the body checks in step 4.
 - 2026-11-25: two pieces passed checks that never compared them with the channel's published work. One was flat vector art where the channel uses storybook illustration; one was a realistic animal where the channel uses a round cartoon one. Hence the look check in step 4.
 - 2026-11-24: this check passed six pieces that the owner then called bland. Every fact and line was fine; nobody would have passed them on. Hence step 2 and the "dull" verdict.
 

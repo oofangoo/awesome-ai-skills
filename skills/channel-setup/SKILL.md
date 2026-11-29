@@ -3,8 +3,8 @@ name: channel-setup
 category: plan
 when: [setup]
 description: Onboard a channel with the owner so it can then run by itself, one step at a time - diagnose what works from where you run and give the owner one list to switch on, audit and research, agree the charter, wire every route, plan from proven posts, start the workflows, prove one piece. Use while channel.json says setup.
-version: 8
-last_reviewed: 2026-11-25
+version: 9
+last_reviewed: 2026-11-26
 ---
 
 # Channel setup
@@ -29,7 +29,7 @@ last_reviewed: 2026-11-25
 
 The owner may run you in any app. So the first job is to find out what you can do from where you are, and to hand the owner one list of what to switch on. Do this again whenever you are started somewhere new.
 
-1. **Read what exists:** old brand notes, decisions and plans. List the owner's standing decisions. They go on the decision sheet in part 2 as keep, change or drop.
+1. **Read what exists:** old brand notes, decisions and plans. In a repo that held work before it became a channel, that means its own status, decision and lesson pages, and `AGENTS.before.md`. Its production rules stay in force for making pieces; say where they are in `state.md`. List the owner's standing decisions. They go on the decision sheet in part 2 as keep, change or drop.
 2. **Write where you run,** in `access.json` under `runs_in`. Only you can see your own tools: the app's name, the kind of session, whether you have a shell, every browser and way of controlling one that you have (a built-in one, a cloud one, an extension, desktop control) and whether each can stay signed in, each connector you can call, whether you can run on a schedule, whether your files last. Look at your real tool list. Do not answer from memory.
 3. **List the platforms in view** under `in_view`: every platform the channel has an account on or is considering, with `has_account`.
 4. **Read the tool cards first** (`kit/skills/INDEX.md`, "Tools by job"). They say which routes exist for a tool and what the owner must do once.
@@ -60,7 +60,7 @@ The owner may run you in any app. So the first job is to find out what you can d
 
 10. **Write `charter.md` and `channel.json` from the answers.** One platform to start. One or two formats, at a rhythm that can be kept up. One number and one date, with 30- and 90-day checkpoints. The monthly caps. `approve-each` or `auto` for every format. What reaches the owner, and where.
 11. **Name the material.** What real things will the pieces be made from: things that happened, readers' questions, the channel's own numbers, public sources? And why would a stranger listen to this account? A channel with neither makes posts anyone could have made.
-12. **Write the house look, `look.md`.** Start from what is already published or approved: open the pieces, not notes about them. List them as reference pieces, with where each one's source files are kept. Write what stays the same (art style, characters, colours, type, layout, sound) and what never appears. Add the owner's earlier style decisions. A new channel with nothing published yet makes one sample piece for this, and the owner picks.
+12. **Write the house look, `look.md`.** Start from what is already published or approved: open the pieces, not notes about them. List them as reference pieces, with where each one's source files are kept. Write what stays the same (art style, characters, colours, type, layout, sound) and what never appears. Add the owner's earlier style decisions. A new channel with nothing published yet makes one sample piece for this, and the owner picks. A channel with more than one series or show writes what all share first, then one short section per series.
 13. **Read both back.** Commit `charter.md`, `channel.json` and `look.md` as `[owner]` after the owner's yes. Remove the template lines.
 
 ## Part 4. Wire and test every route

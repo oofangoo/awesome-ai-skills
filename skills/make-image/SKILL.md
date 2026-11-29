@@ -3,8 +3,8 @@ name: make-image
 category: make
 when: [make]
 description: Make still images with an AI image tool, and check them properly. Use for post images, covers and video frames.
-version: 2
-last_reviewed: 2026-11-25
+version: 3
+last_reviewed: 2026-11-28
 ---
 
 # Make an image
@@ -16,6 +16,7 @@ You need a picture made by an AI image tool: a post image, a cover, a frame for 
 ## Steps
 
 1. **Open `look.md` first.** Start from a reference piece's source: its first frame, its template, its prompt. Never from words alone. For a character who returns, give the tool an approved picture of that character every time.
+   **Never draw people, animals or scenes with code** (shapes placed by a script). Code may only lay text, frames and paper over finished artwork. No image tool works from where you run: say so, and make nothing.
 2. **Say what the picture must show** in one line, and where it will be seen. The shape and crop come from the platform, so decide them first.
 3. **Pick the tool** from `kit/tools/` by its "Best at" line.
 4. **Use references for anything that returns.** A person, a place or a product that appears more than once gets approved reference pictures. For a place, fix a simple floor plan and move the camera, not the room.
@@ -51,7 +52,7 @@ You need a picture made by an AI image tool: a post image, a cover, a frame for 
 
 ## Known problems
 
-- (none yet)
+- 2026-11-28: a card's people were drawn by a script from shapes: blocky body, blob head, a floating hand. It passed two reviews that checked only words and sources. The owner called it weird and below standard. Hence the line under step 1.
 
 ## Results
 
