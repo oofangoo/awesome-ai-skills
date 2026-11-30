@@ -31,6 +31,7 @@ Skills for running a social media channel as a series of small experiments. They
 - [content-plan](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/content-plan) - Turn a strategy into a rolling two-to-four-week plan in which every slot is a recorded bet.
 - [find-the-angle](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/find-the-angle) - Find the fresh, true thing to say about a subject before making anything.
 - [find-what-works](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/find-what-works) - Study other accounts' unusual hits, with links and numbers, to find what to model pieces on.
+- [grow-a-small-account](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/grow-a-small-account) - Grow a small account: find where people drop away, read early signals instead of totals, turn your own hits into recipes, and give each bet enough pieces and time.
 - [niche-research](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/niche-research) - Size up a channel idea before committing: the audience, who serves it, the gap, the cost and the odds.
 - [strategy](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/strategy) - Turn an audit and a study of proven posts into one to three bets with targets, stop rules and a format sheet.
 <!-- /catalog:plan -->
