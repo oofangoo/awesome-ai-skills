@@ -4,8 +4,8 @@ category: learn
 when: [measure]
 every_piece: yes
 description: Read a post's numbers at the right age and record them honestly. Use every session that has readings due.
-version: 1
-last_reviewed: 2026-11-23
+version: 2
+last_reviewed: 2026-12-06
 ---
 
 # Measure
@@ -20,7 +20,7 @@ last_reviewed: 2026-11-23
 2. **Take the public numbers first.** Views, likes, comments and shares that show on the public page need no sign-in. Any agent can read them. The platform's tool card lists which numbers are public.
 3. **Then the signed-in numbers,** from the platform's own insights page. Check the account name on screen first.
 4. **Read at the set ages:** 24 hours and 7 days, or what `channel.json` says. If you are late, read anyway. The script records the post's real age.
-5. **Record it:** `dcos read --channel . ID --source public views=120 shares=3 stayed=na`.
+5. **Record it:** `dcos read --channel . ID --source public views=120 shares=3 stayed=na`. Writing down a number you saw earlier: add `--at` with the time you saw it, so the reading keeps its true age.
 6. **Keep a screenshot** in `work/evidence/` for signed-in numbers.
 7. **Close at the window.** `dcos close` with the main number. The script works out the verdict.
 

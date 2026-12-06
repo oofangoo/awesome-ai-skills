@@ -3,8 +3,8 @@ name: find-what-works
 category: plan
 when: [think, audit]
 description: Study other accounts' unusual hits, with links and numbers, to find what to model pieces on. Use in setup before any strategy, at each monthly audit, when planning bets, and in tend research.
-version: 4
-last_reviewed: 2026-11-24
+version: 5
+last_reviewed: 2026-12-05
 ---
 
 # Find what works for others
@@ -18,7 +18,7 @@ Before a channel's first strategy, at every monthly audit, and whenever your own
 ## Steps
 
 1. **Pick 5 to 10 comparable channels.** Same platform and format, a similar audience. Prefer ones that grew recently from small, not giants. Mix sizes.
-2. **Find each one's usual.** The median views of their last 10 to 20 posts. Use numbers you can see without signing in.
+2. **Find each one's usual.** The median views of their last 10 to 20 posts. Use numbers you can see without signing in. Keep each format's usual apart: a Short is not compared with a long video. Where a tool card does steps 2 and 3 from public feeds (job `research` in `kit/tools/`), use it.
 3. **Find the outliers.** Posts at 2× their usual or more. A big channel's normal post is not a hit; a small channel's 5× post is.
 4. **Gather what you can for each outlier.** You may not be able to watch it. Collect the transcript or captions, a few frames, the title and cover, the top comments, the visible numbers and the size of the account. Say what you could not get.
 5. **Write down how it is built.** The format, the length in words or seconds, the number and kind of pictures, how much text is on them, how it opens and how it ends. The strategy's format sheet is written from these facts.

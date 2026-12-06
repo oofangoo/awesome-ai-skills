@@ -3,8 +3,8 @@ name: channel-setup
 category: plan
 when: [setup]
 description: Onboard a channel with the owner so it can then run by itself, one step at a time - diagnose what works from where you run and give the owner one list to switch on, audit and research, agree the charter, wire every route, plan from proven posts, start the workflows, prove one piece. Use while channel.json says setup.
-version: 9
-last_reviewed: 2026-11-26
+version: 10
+last_reviewed: 2026-12-06
 ---
 
 # Channel setup
@@ -24,6 +24,7 @@ last_reviewed: 2026-11-26
 - **Say it short.** What you found, what you recommend, what you need. Lead with the answer. Ten lines; the page behind it holds the rest.
 - **Evidence, best first:** this channel's own numbers, when they are big enough to read; proven posts of comparable accounts, with their numbers; the platform's own guidance. General studies come last and never decide anything alone.
 - **Make nothing before part 5.** No drafts, pictures or test designs until the charter is agreed.
+- **A piece the owner has you post during setup still gets measured.** It cannot be a bet yet. Write it in `state.md` with its post time. Read its number at a day and at a week, and record it with `dcos backfill`. Setup has no scheduled runs, so agree with the owner who takes those readings before the piece goes out.
 
 ## Part 1. Diagnose yourself
 
@@ -61,7 +62,7 @@ The owner may run you in any app. So the first job is to find out what you can d
 10. **Write `charter.md` and `channel.json` from the answers.** One platform to start. One or two formats, at a rhythm that can be kept up. One number and one date, with 30- and 90-day checkpoints. The monthly caps. `approve-each` or `auto` for every format. What reaches the owner, and where.
 11. **Name the material.** What real things will the pieces be made from: things that happened, readers' questions, the channel's own numbers, public sources? And why would a stranger listen to this account? A channel with neither makes posts anyone could have made.
 12. **Write the house look, `look.md`.** Start from what is already published or approved: open the pieces, not notes about them. List them as reference pieces, with where each one's source files are kept. Write what stays the same (art style, characters, colours, type, layout, sound) and what never appears. Add the owner's earlier style decisions. A new channel with nothing published yet makes one sample piece for this, and the owner picks. A channel with more than one series or show writes what all share first, then one short section per series.
-13. **Read both back.** Commit `charter.md`, `channel.json` and `look.md` as `[owner]` after the owner's yes. Remove the template lines.
+13. **Read both back.** Show the look as pictures, not as text: frames from the reference pieces side by side, on a page the owner can open on a phone, and ask which piece sets the standard. Commit `charter.md`, `channel.json` and `look.md` as `[owner]` after the owner's yes. Remove the template lines.
 
 ## Part 4. Wire and test every route
 
@@ -129,6 +130,9 @@ The owner may run you in any app. So the first job is to find out what you can d
 - 2026-11-24: an agent whose browser failed wrote every platform job as a browser route and gave the owner "pending a working connection" three times. It never tried the key route, which its app could have used. It also told the owner to use a menu the owner's app does not have, twice. Hence part 1, steps 6, 8 and 9.
 - 2026-11-25: two channels made pieces that did not look like anything they had published. Neither had its look written down in one place: one had it only in an old decision note, one had a playbook that allowed "photorealistic or cartoon". Hence step 12 and `look.md`.
 - 2026-11-24: an agent opened with only a repo link asked what the owner wanted, though `state.md` said. Told to resume, it tried one browser, then told the owner to start another chat and paste a prompt; then asked the owner to open a page and read out a name. The built-in browser it had listed worked first time, once the owner named it. Then it stopped after one check and waited for "keep going". Six steers in one sitting. Hence `START.md`, "Run from start to finish", and step 6.
+
+- 2026-12-06: a house look was sent to the owner as text. The owner asked for pictures, then chose one piece as the standard and called the others too slow. Hence the pictures in step 13.
+- 2026-12-06: a channel in setup scheduled a run of pieces at the owner's word. No session ran for the next week, so none was measured. Hence the measuring line under "How to work with the owner".
 
 ## Results
 
