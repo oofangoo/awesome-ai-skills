@@ -14,6 +14,7 @@ A skill is a folder with a `SKILL.md` file: when to use it, the steps, and the c
 - [Video production](#video-production)
 - [Story and writing](#story-and-writing)
 	- [Thai writing](#thai-writing)
+- [Job applications and CVs](#job-applications-and-cvs)
 - [Ideas and marketing](#ideas-and-marketing)
 - [Building skills](#building-skills)
 - [Sources behind the skills here](#sources-behind-the-skills-here)
@@ -76,12 +77,21 @@ Skills for running a social media channel as a series of small experiments. They
 ## Story and writing
 
 - [Story Skills](https://github.com/danjdewhurst/story-skills) - Eighteen skills for planning, drafting and revising fiction, from premise and plot to line editing and a simulated reader panel. By Daniel Dewhurst, MIT.
+- [Humanizer](https://github.com/blader/humanizer) - Rewrites AI-sounding prose so it reads like the writer, without changing what it says, using Wikipedia's list of signs of AI writing. By Siqi Chen, MIT.
+- [Sepia](https://github.com/Nanako0129/sepia/tree/main/skills/sepia) - Reviews, refactors or rewrites fiction and professional prose so it no longer reads as machine-written, with rules per document type. By Nyanako, MIT.
+
 ### Thai writing
 
 - [kien-thai](https://github.com/chakrit/kien-thai/tree/main/skills/kien-thai) - Drafts and edits Thai prose with guidance on sentence rhythm, word order and register. By Chakrit Wichian, MIT.
 - [thai-writing](https://github.com/Sophon-Kr/thai-native/tree/main/skills/thai-writing) - Adapts Thai vocabulary, forms of address and polite particles to the reader and setting, from team chats to formal correspondence. By Sophon Kraipinit and the thai-native contributors, MIT.
 - [thai-humanizer](https://github.com/citelogics-th/thai-humanizer) - Revises repetitive phrasing and literal translations in Thai drafts while preserving the author’s voice. By the thai-humanizer contributors, MIT.
 - [thaiproof](https://github.com/nuttakulsv/thaiproof/tree/main/skills/thaiproof) - Checks Thai drafts for spelling, loanwords and sentence-final particles, and flags phrasing for an editor to review. By nuttakulsv, MIT.
+
+## Job applications and CVs
+
+- [build-tailored-resume](https://github.com/SankaiAI/ats-optimized-resume-agent-skill) - Turns a master resume and a job description into a tailored, ATS-readable Word document through gated stages, with a Python renderer. By ShawnAI, MIT.
+- [cv-builder](https://github.com/claude-office-skills/skills/tree/main/cv-builder) - Builds a CV as a PDF from one YAML file with RenderCV, in several themes. By AGI Lab, MIT.
+- [tailored-resume-generator](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/tailored-resume-generator) - Reads a job description and reorders and rewords a resume to match it, keeping every claim true to the original. By Composio, no licence stated.
 
 ## Ideas and marketing
 
@@ -91,6 +101,7 @@ Skills for running a social media channel as a series of small experiments. They
 ## Building skills
 
 - [OpenAI Skills](https://github.com/openai/skills) - The source of the image generation, skill creator and skill installer skills. By OpenAI, licence per skill.
+- [find-skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) - Searches the skills.sh directory for an installable skill when someone asks how to do something, and installs it with the Skills CLI. By Vercel Labs, MIT.
 
 ## Sources behind the skills here
 
