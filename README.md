@@ -70,8 +70,10 @@ Skills for running a social media channel as a series of small experiments. They
 ## Video production
 
 <!-- catalog:video-production -->
+- [blender-render-without-gpu](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/blender-render-without-gpu) - Render a Blender shot on a computer without a graphics card by lighting the set once and projecting it back on the geometry.
 - [higgsfield-video-planning](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/higgsfield-video-planning) - Turn a video idea into a brief with timed action, reference roles, shot prompts and a production handoff.
 - [higgsfield-video-production](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/higgsfield-video-production) - Carry a brief through generation, recovery, download and review, keeping "rendered" apart from "accepted".
+- [make-2-5d-cartoon](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/make-2-5d-cartoon) - Make a short vertical cartoon with flat drawn characters acting in a lit 3D Blender set, from sourced script to checked file.
 <!-- /catalog:video-production -->
 
 ## Story and writing

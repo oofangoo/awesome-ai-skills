@@ -1,0 +1,64 @@
+---
+name: make-2-5d-cartoon
+description: Make a short vertical cartoon with flat drawn characters acting inside a lit 3D Blender set, from a sourced script to a checked 1080x1920 file with voice, captions and timed sounds. Use for 2.5D shorts, flat characters in 3D rooms, or true-story explainers acted out by cartoon characters. Not for slideshows of stills or AI-generated video clips.
+example-prompt: Make a 12-second 2.5D cartoon short about the first earthquake detector, with flat characters in a 3D palace hall.
+---
+
+# Make a 2.5D cartoon short
+
+Flat characters, real light. The set has depth, worn materials and one clear light. The characters stay drawings. The join between them is what makes the look, so check it at every step.
+
+## Before you start
+
+- **Tools:** Blender 5, ffmpeg, Node with Remotion, Whisper, Python. Optional: a Blender connector for the agent and a sound-effects tool. Sources and licences are in [references/tools.md](references/tools.md).
+- **Start with 10 to 15 seconds.** Prove the look before you plan a minute.
+- **Time one full-size frame early.** Without a graphics card, use the `blender-render-without-gpu` skill and plan small camera moves.
+
+## Steps
+
+1. **Script and sources.** One sentence per idea. The first line is the hook, the last is the payoff. List every claim in `sources.md` with a link you opened. Cut what you cannot source. Say what is legend and what is record.
+2. **Voice, then timing.** Record the voice before you animate. The owner's own voice is best; mark a computer voice as temporary. Get word times with Whisper, then run `scripts/captions.py`. Correct its words against the script.
+3. **Shot list in frames.** Copy [assets/shotlist.md](assets/shotlist.md). A new shot for each idea, about every 2 seconds. Each row says why the camera moves, the one thought being acted, and the frame of each physical event.
+4. **Build the set in three passes, and look at a render after each.** Block: plain shapes and final cameras. Light: one main light with a reason, such as a window, and small warm lamps. Dress: materials at real size, wear on the edges, clutter. Do not fix a weak composition with detail.
+5. **Build the main prop properly.** It gets the close-up, so give it the most time.
+6. **Draw the characters as parts.** Original designs only. Follow [references/characters.md](references/characters.md), starting from [assets/example-character](assets/example-character). Judge `sheet.png` at phone size before rigging.
+7. **Act.** Follow [references/acting.md](references/acting.md). Render a still of each key pose and check that the thought reads without sound.
+8. **Render sample frames of every shot, then the whole picture.** Fix the samples first.
+9. **Assemble** in Remotion with [assets/Episode.tsx](assets/Episode.tsx) and [assets/episode.json](assets/episode.json). Point the project's `registerRoot` at its `Root`. Captions are 1 or 2 words, low in the middle, and cut on the word. Only stressed words pop.
+10. **Sound only for things that happen.** Find each file's loud point with `scripts/peaks.sh` and place that on the event's frame. The voice stays on top.
+11. **Review the export, not the project.** Run `scripts/review.sh final.mp4 review`. Judge `phone.png` first. Write the three worst problems as: where, what is wrong, what to change, what to keep. Fix those, render only the frames they touch, and look again.
+
+## House rules
+
+Copy these into the project's instruction file, with changes for the channel.
+
+- 1080x1920 at 30 frames a second. Render at that size; never crop or enlarge the final.
+- Flat colour, thick dark outline, contact shadow under every character.
+- One motivated main light, warm small lights, soft background.
+- No centred title on a gradient, corner labels, frame borders, fade on everything, or whoosh on every cut.
+
+## Checks before you call it done
+
+- The file is 1080x1920, 30 fps, the planned number of frames, and plays to the end with sound.
+- The story reads with the sound off.
+- Every spoken claim is in `sources.md`.
+- No character floats, glows brighter than the set, or appears before its entrance.
+- Each hit lands on its frame.
+- Someone listened to it. If no one could, say so and ask the owner.
+- You say which stage it is at: drafted, rendered, checked or approved. Posting is a separate decision.
+
+## Known problems
+
+- A sound tool can pick something absurd for a plain request. Read what it chose; name the material and action, such as metal and drop.
+- A design for a person from a real culture can slide into a stereotype. Check hats, eyes and beards against period sources, and redraw when in doubt.
+- Blender 5 stores animation in slots. `cutout_rig.py` handles it; older snippets fail.
+
+## Results
+
+- Tried on one 12-second test with six shots. The script, voice timing, set, characters and key poses were made this way, and full-size frames of one shot were checked.
+- The captions and sound template was rendered from start to end with a stand-in picture.
+- Not proven yet: the finished short, its sound mix by ear, and any audience result. Treat the numbers as starting points.
+
+## Credits
+
+The order of work, house rules and review loop follow an idea in Dumble's article on building a 2.5D motion studio, rewritten here. See [CREDITS.md](https://github.com/oofangoo/awesome-ai-skills/blob/main/CREDITS.md).

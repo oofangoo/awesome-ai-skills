@@ -26,6 +26,11 @@
   ],
   "extra": [
     {
+      "name": "blender-render-without-gpu",
+      "section": "video-production",
+      "description": "Render a Blender shot on a computer without a graphics card by lighting the set once and projecting it back on the geometry."
+    },
+    {
       "name": "higgsfield-video-planning",
       "section": "video-production",
       "description": "Turn a video idea into a brief with timed action, reference roles, shot prompts and a production handoff."
@@ -34,6 +39,11 @@
       "name": "higgsfield-video-production",
       "section": "video-production",
       "description": "Carry a brief through generation, recovery, download and review, keeping \"rendered\" apart from \"accepted\"."
+    },
+    {
+      "name": "make-2-5d-cartoon",
+      "section": "video-production",
+      "description": "Make a short vertical cartoon with flat drawn characters acting in a lit 3D Blender set, from sourced script to checked file."
     }
   ],
   "descriptions": {

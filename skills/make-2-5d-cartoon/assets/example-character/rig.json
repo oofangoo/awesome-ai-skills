@@ -1,0 +1,51 @@
+{
+ "viewbox": [0, 0, 1000, 1700],
+ "units_per_metre": 1000,
+ "centre": 500,
+ "ground": 1665,
+ "neck": [500, 710],
+ "shadow": [0.45, 0.28],
+ "parts": {
+  "body": {
+   "layer": 0,
+   "pivot": [500, 1660]
+  },
+  "arm_rest": {
+   "layer": 1,
+   "pivot": [620, 800]
+  },
+  "arm_raise": {
+   "layer": 2,
+   "pivot": [630, 830]
+  },
+  "head": {
+   "layer": 5,
+   "parent": "neck"
+  },
+  "eyes_neutral": {
+   "layer": 6,
+   "parent": "face"
+  },
+  "eyes_side": {
+   "layer": 6,
+   "parent": "face"
+  },
+  "eyes_wide": {
+   "layer": 6,
+   "parent": "face"
+  },
+  "mouth_closed": {
+   "layer": 7,
+   "parent": "face"
+  },
+  "mouth_open": {
+   "layer": 7,
+   "parent": "face"
+  }
+ },
+ "sheet": [
+  ["body", "arm_rest", "head", "eyes_neutral", "mouth_closed"],
+  ["body", "arm_rest", "head", "eyes_side", "mouth_closed"],
+  ["body", "arm_raise", "head", "eyes_wide", "mouth_open"]
+ ]
+}
