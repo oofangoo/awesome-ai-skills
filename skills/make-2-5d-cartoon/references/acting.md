@@ -24,4 +24,5 @@ Write it as a line before keying it: *Eyes drop to the ball f74, leans in f78, m
 - Finish the sentence "the camera moves because…" or keep it still.
 - Push in for importance, follow a thing that moves, pull back to reveal. One of these per shot.
 - Change size or angle clearly at each cut. Two similar framings in a row look like a mistake, unless the repeat is the joke.
-- Focus on the thing the line is about.
+- Focus on the thing the line is about. A pointing hand or a caption must not cover it.
+- Heads lean and grow in a push. Leave room at both edges on the last frame, not only the first.

@@ -24,7 +24,7 @@ Flat characters, real light. The set has depth, worn materials and one clear lig
 6. **Draw the characters as parts.** Original designs only. Follow [references/characters.md](references/characters.md), starting from [assets/example-character](assets/example-character). Judge `sheet.png` at phone size before rigging.
 7. **Act.** Follow [references/acting.md](references/acting.md). Render a still of each key pose and check that the thought reads without sound.
 8. **Render sample frames of every shot, then the whole picture.** Fix the samples first.
-9. **Assemble** in Remotion with [assets/Episode.tsx](assets/Episode.tsx) and [assets/episode.json](assets/episode.json). Point the project's `registerRoot` at its `Root`. Captions are 1 or 2 words, low in the middle, and cut on the word. Only stressed words pop.
+9. **Assemble** in Remotion with [assets/Episode.tsx](assets/Episode.tsx) and [assets/episode.json](assets/episode.json). Point the project's `registerRoot` at its `Root`. Captions are 1 or 2 words, low in the middle, and cut on the word. Set `captionTop` so they never cover the thing the line is about. Only stressed words pop.
 10. **Sound only for things that happen.** Find each file's loud point with `scripts/peaks.sh` and place that on the event's frame. The voice stays on top.
 11. **Review the export, not the project.** Run `scripts/review.sh final.mp4 review`. Judge `phone.png` first. Write the three worst problems as: where, what is wrong, what to change, what to keep. Fix those, render only the frames they touch, and look again.
 
@@ -55,9 +55,9 @@ Copy these into the project's instruction file, with changes for the channel.
 
 ## Results
 
-- Tried on one 12-second test with six shots. The script, voice timing, set, characters and key poses were made this way, and full-size frames of one shot were checked.
-- The captions and sound template was rendered from start to end with a stand-in picture.
-- Not proven yet: the finished short, its sound mix by ear, and any audience result. Treat the numbers as starting points.
+- One finished 12-second short: six shots, three characters, 1080x1920, voice, captions and timed sounds.
+- Sample frames caught leaning feet that left the floor, cropped heads and a hand hiding the main prop. The review of the first full export caught captions over the prop and a cropped last shot. Each was fixed by rendering again only the shots it touched.
+- It was checked through frames, frame-to-frame change and sound levels. Not proven yet: the sound mix by ear, a longer short, and any audience result. Treat the numbers as starting points.
 
 ## Credits
 

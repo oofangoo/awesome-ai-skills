@@ -6,8 +6,10 @@
     keys(R["root"], "location", [(0, (-.5, -2, 0), "CONSTANT")])
     swap(R, "eyes", [(0, "neutral"), (74, "down"), (84, "wide")])
     keys(R["neck"], "rotation_euler", [(79, 0, "BACK", "EASE_OUT"), (88, .12, "CONSTANT")], index=1)
+    keys(R["root"], '["lean"]', [(79, 0, "BACK", "EASE_OUT"), (87, .1, "CONSTANT")])
 
-The character faces the -Y direction. R holds the empties root, neck and face, every part by
+Lean with the root's "lean" (sideways metres per metre of height). Rotating the root lifts one side
+of the feet off the floor and pushes the other through it. The character faces the -Y direction. R holds the empties root, neck and face, every part by
 name, and the contact shadow. Put the root's origin where the feet touch the floor.
 """
 import json, os
@@ -86,6 +88,25 @@ def contact_shadow(name, half_size, collection="CHARS"):
     return o
 
 
+def _drive(owner, path, root, expression, index=-1):
+    d = owner.driver_add(path, index).driver if index >= 0 else owner.driver_add(path).driver
+    v = d.variables.new()
+    v.name, v.targets[0].id, v.targets[0].data_path = "lean", root, '["lean"]'
+    d.expression = expression
+
+
+def _leans(o, root, slant):
+    """Slide a part sideways with its height; slant its picture too, so the hem stays flat."""
+    _drive(o, "location", root, f"{o.location.x:.5f} + {o.location.z:.5f} * lean", 0)
+    if slant:
+        o.shape_key_add(name="Basis")
+        k = o.shape_key_add(name="lean")
+        k.slider_min = -1
+        for p in k.data:
+            p.co.x += p.co.z
+        _drive(k, "value", root, "lean")
+
+
 def rig(folder, collection="CHARS", tint=(1, 1, 1), strength=1.5):
     folder = os.path.abspath(folder)
     name = os.path.basename(folder)
@@ -108,7 +129,9 @@ def rig(folder, collection="CHARS", tint=(1, 1, 1), strength=1.5):
 
     nx, nz = place(*man["neck"])
     empty("root", (0, 0, 0))
+    R["root"]["lean"] = 0.0
     empty("neck", (nx, 0, nz), R["root"])
+    _leans(R["neck"], R["root"], False)
     empty("face", (0, 0, 0), R["neck"])
     for part, p in man["parts"].items():
         bx0, by0, bx1, by1 = man["boxes"][part]
@@ -121,6 +144,8 @@ def rig(folder, collection="CHARS", tint=(1, 1, 1), strength=1.5):
         if parent != "root":
             x, z = x - nx, z - nz
         o.parent, o.location = R[parent], (x, -.004 * p["layer"], z)
+        if parent == "root":
+            _leans(o, R["root"], True)
         R[part] = o
     sh = contact_shadow(f"{name}_shadow", man.get("shadow", [.5, .3]), collection)
     sh.parent = R["root"]
@@ -131,7 +156,9 @@ def rig(folder, collection="CHARS", tint=(1, 1, 1), strength=1.5):
 def keys(o, path, ks, index=-1):
     """ks: (frame, value, interpolation[, easing]). The interpolation starts at that key."""
     for k in ks:
-        if index >= 0:
+        if path.startswith("["):
+            o[path[2:-2]] = float(k[1])
+        elif index >= 0:
             getattr(o, path)[index] = k[1]
         else:
             setattr(o, path, k[1])

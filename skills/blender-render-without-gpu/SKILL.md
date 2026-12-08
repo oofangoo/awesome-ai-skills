@@ -42,7 +42,7 @@ Try it first on the small room: `blender -b --factory-startup -P scripts/example
 ## Rules that save a night
 
 - **One Blender job at a time.** Two jobs on a small server share the same cores and can run out of memory together.
-- **Large plates fail at the end, not the start.** The denoiser wants the whole picture in memory. `plates.py` renders strips and joins them. Lower `strip_megapixels` if a job is still killed.
+- **Large plates fail at the end, not the start.** Here a 3.6-megapixel plate stopped and restarted near its end, probably for lack of memory. `plates.py` renders strips and joins them, and the same plate then finished. Lower `strip_megapixels` if a job is still killed.
 - **Changing the set, the lights or a projector makes its plates wrong.** Delete those plates. Changing the acting, the shot camera or the blur does not.
 - **Plate size:** plate height × (projector lens ÷ shot lens) is the number of real pixels behind a full frame. Aim for 70% of the frame height or more in focus.
 - **A big pull-back** needs two plates on one layer: a wide one, then a close one on top. Mix a lens zoom with a short move.
@@ -66,9 +66,9 @@ Try it first on the small room: `blender -b --factory-startup -P scripts/example
 ## Results
 
 - Small test room, 360x640: the projected frames matched direct renders of the same frames by eye, at about 3 seconds each.
-- A detailed hall, 1080x1920, 4 processor cores, no graphics card: 22 seconds a frame, with another render running. Direct rendering was estimated at 150 to 190 seconds from smaller stills. The shot's plate took about 6 minutes.
-- `check_plan.py` covered six shots in 15 seconds and caught one projector that was too narrow.
-- Not proven yet: a whole short rendered this way and watched in motion. Sample frames from one of its six shots have been checked.
+- A detailed hall, 1080x1920, 4 processor cores, no graphics card: a 12-second short of six shots. Seven plates took 57 minutes, and 344 frames took 76 minutes, about 13 seconds each. Direct rendering was estimated at 150 to 190 seconds a frame from smaller stills, or 15 hours or more.
+- `check_plan.py` covered six shots in 15 seconds and caught a projector that was too narrow and a last frame that looked past its plate.
+- A pull-back from a close plate to a wide one showed no seam, and the change from frame to frame was smooth. Not proven yet: long camera moves and other scenes.
 
 ## Credits
 

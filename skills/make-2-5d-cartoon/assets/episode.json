@@ -1,7 +1,7 @@
 {
  "fps": 30,
  "frames": 360,
- "captionTop": 1290,
+ "captionTop": 1430,
  "roomTone": "room.wav",
  "hits": [
   { "src": "clang.wav", "at": 44, "peak": 0.13, "volume": 0.6, "frames": 34 },

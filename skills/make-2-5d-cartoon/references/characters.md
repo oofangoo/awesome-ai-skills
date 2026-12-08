@@ -31,4 +31,5 @@ Then, in Blender's Python, `from cutout_rig import rig, keys, swap, show`. The t
 
 - `tint` takes the colour of the main light, and `strength` its brightness. Compare a white part of the character with a white thing in the set.
 - The parts give no light and take no shadow. That is the look. The contact shadow does the grounding.
+- To lean a character, key the root's `lean`, not its rotation. A rotated root lifts one side of the feet and pushes the other through the floor.
 - Turn the root to face the camera when a shot is far from straight on.

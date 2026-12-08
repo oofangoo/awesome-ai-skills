@@ -89,7 +89,7 @@ for shot in plan["shots"]:
                 n["outside"] += not inside
                 n["hidden"] += inside and not clear
         k = 100 / max(n["seen"], 1)
-        flag = n["outside"] * k > 1 or n["hidden"] * k > 3 or n["none"] * k > .5
+        flag = n["outside"] * k > .2 or n["hidden"] * k > 3 or n["none"] * k > .5
         bad |= flag
         print(f"CHECK {shot['name']} frame {f}: outside {n['outside']*k:.1f}%  hidden {n['hidden']*k:.1f}%"
               f"  no plate {n['none']*k:.1f}%  {'LOOK' if flag else 'ok'}", flush=True)

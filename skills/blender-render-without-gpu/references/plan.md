@@ -41,4 +41,6 @@ Every surface a shot can see must be in one of its layers, in `live` or in `keep
 | `hidden` | A ghost of the thing in front, printed on the wall behind | Separate layer with its own plate, or move the projector nearer the shot camera |
 | `no plate` | Surface lit in the old way, noisy or dark | Add its collection to `layers` |
 
+The check marks `outside` above 0.2%. Even 0.4% showed as a streaked corner at full size.
+
 Small `hidden` values are normal where thin things overlap. Whether they matter depends on focus, so look at sample frames.
