@@ -16,9 +16,9 @@ Flat characters, real light. The set has depth, worn materials and one clear lig
 
 ## Steps
 
-1. **Script and sources.** One sentence per idea. The first line is the hook, the last is the payoff. List every claim in `sources.md` with a link you opened. Cut what you cannot source. Say what is legend and what is record.
+1. **Find the story before the shots.** Read [references/story-design.md](references/story-design.md). Choose one true, concrete event with a question or change at its centre. Write a one-sentence story spine, then a short beat outline: hook/question, context, complication, decisive event or reveal, payoff. Give every beat a cause, consequence, or new understanding; cut background that does not change what the viewer expects. The first line raises the question, the last answers it or changes its meaning. List claims in `sources.md` with links you opened. Separate documented fact from interpretation and legend; cut or qualify what you cannot source.
 2. **Voice, then timing.** Record the voice before you animate. The owner's own voice is best; mark a computer voice as temporary. Get word times with Whisper, then run `scripts/captions.py`. Correct its words against the script.
-3. **Shot list in frames.** Copy [assets/shotlist.md](assets/shotlist.md). A new shot for each idea, about every 2 seconds. Each row says why the camera moves, the one thought being acted, and the frame of each physical event.
+3. **Shot list in frames.** Copy [assets/shotlist.md](assets/shotlist.md). A new shot for each story beat or idea, usually around every 2 seconds. Each row says what changes in the story, why the camera moves, the one thought being acted, and the frame of each physical event. Let the cut land when the meaning changes, not because a timer rang.
 4. **Build the set in three passes, and look at a render after each.** Block: plain shapes and final cameras. Light: one main light with a reason, such as a window, and small warm lamps. Dress: materials at real size, wear on the edges, clutter. Do not fix a weak composition with detail.
 5. **Build the main prop properly.** It gets the close-up, so give it the most time.
 6. **Draw the characters as parts.** Original designs only. Follow [references/characters.md](references/characters.md), starting from [assets/example-character](assets/example-character). Judge `sheet.png` at phone size before rigging.
@@ -41,6 +41,7 @@ Copy these into the project's instruction file, with changes for the channel.
 
 - The file is 1080x1920, 30 fps, the planned number of frames, and plays to the end with sound.
 - The story reads with the sound off.
+- A viewer can state the opening question, the key change, and the payoff after one watch; no shot exists only to decorate a fact.
 - Every spoken claim is in `sources.md`.
 - No character floats, glows brighter than the set, or appears before its entrance.
 - Each hit lands on its frame.
