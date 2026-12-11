@@ -16,7 +16,7 @@ Some skills in `skills/` use ideas from other people's public work. Each source 
 
 The two Higgsfield skills, `higgsfield-video-planning` and `higgsfield-video-production`, were written here. Higgsfield's name, documentation and terms belong to Higgsfield; its documentation is linked, not copied.
 
-The scripts in `blender-render-without-gpu` and `make-2-5d-cartoon` were written here. The tools they work with are linked in the skills and keep their own licences.
+The scripts in `blender-render-without-gpu`, `make-2-5d-cartoon` and `pixel-animation-on-painted-backgrounds` were written here. The tools they work with are linked in the skills and keep their own licences. `pixel-animation-on-painted-backgrounds` is built to run with the [pixelfx](https://github.com/patch-gg/pixelfx) engine (© 2026 Patch and Hugo Duprez, MIT); no pixelfx code is copied into it.
 
 ## Rules for taking in outside work
 

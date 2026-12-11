@@ -45,6 +45,12 @@
       "section": "video-production",
       "description": "Make a short vertical cartoon with flat drawn characters acting in a lit 3D Blender set, from sourced script to checked file."
     }
+,
+    {
+      "name": "pixel-animation-on-painted-backgrounds",
+      "section": "video-production",
+      "description": "Animate code-drawn pixel characters in front of painted pixel-art backgrounds, with a floor per background and a floor-check sheet."
+    }
   ],
   "descriptions": {
     "channel-audit": "Take stock of a channel before changing anything: its usual numbers, its weak step, and what cannot be seen.",
