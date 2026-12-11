@@ -82,6 +82,7 @@ Skills for running a social media channel as a series of small experiments. They
 - [Story Skills](https://github.com/danjdewhurst/story-skills) - Eighteen skills for planning, drafting and revising fiction, from premise and plot to line editing and a simulated reader panel. By Daniel Dewhurst, MIT.
 - [Humanizer](https://github.com/blader/humanizer) - Rewrites AI-sounding prose so it reads like the writer, without changing what it says, using Wikipedia's list of signs of AI writing. By Siqi Chen, MIT.
 - [Sepia](https://github.com/Nanako0129/sepia/tree/main/skills/sepia) - Reviews, refactors or rewrites fiction and professional prose so it no longer reads as machine-written, with rules per document type. By Nyanako, MIT.
+- [narrative-content-design](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/narrative-content-design) - Turns a topic or brief into a story-led concept with a truthful hook, clear arc and earned payoff. By oofangoo, no licence stated.
 
 ### Thai writing
 
