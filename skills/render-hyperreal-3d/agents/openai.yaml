@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hyperreal 3D Rendering"
+  short_description: "Build and inspect realistic Blender and Three.js scenes"
+  default_prompt: "Use $render-hyperreal-3d to build a photoreal miniature with a wide view and a close inspection view."

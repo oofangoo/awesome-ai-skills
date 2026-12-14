@@ -75,6 +75,7 @@ Skills for running a social media channel as a series of small experiments. They
 - [higgsfield-video-production](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/higgsfield-video-production) - Carry a brief through generation, recovery, download and review, keeping "rendered" apart from "accepted".
 - [make-2-5d-cartoon](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/make-2-5d-cartoon) - Make a short vertical cartoon with flat drawn characters acting in a lit 3D Blender set, from sourced script to checked file.
 - [pixel-animation-on-painted-backgrounds](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/pixel-animation-on-painted-backgrounds) - Animate code-drawn pixel characters in front of painted pixel-art backgrounds, with a floor per background and a floor-check sheet.
+- [render-hyperreal-3d](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/render-hyperreal-3d) - Build a photorealistic 3D scene in Blender or Three.js and compare the same wide shots and close-ups to find what still looks artificial.
 <!-- /catalog:video-production -->
 
 ## Story and writing
