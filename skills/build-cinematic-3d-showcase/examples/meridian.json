@@ -1,0 +1,16 @@
+{
+  "viewport": [1180, 720],
+  "canvas": "#world",
+  "ready": "body[data-ready=true]",
+  "poster": "#cover",
+  "shots": [
+    {"name": "hall"},
+    {"name": "atlas", "press": "3", "settle_ms": 2100, "compare": "hall"},
+    {"name": "overhead", "press": "5", "settle_ms": 2100, "compare": "atlas"},
+    {"name": "return", "press": "1", "settle_ms": 2100},
+    {"name": "night", "click": "[data-mode='1']", "expect": "[data-mode='1'][aria-pressed='true']", "compare": "return"},
+    {"name": "rain", "click": "[data-mode='2']", "compare": "night"},
+    {"name": "orbit", "drag": [590,360,770,393], "compare": "rain"},
+    {"name": "portrait", "viewport": [390,844], "press": "1", "settle_ms": 2100}
+  ]
+}

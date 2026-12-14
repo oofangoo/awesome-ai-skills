@@ -31,6 +31,11 @@
       "description": "Render a Blender shot on a computer without a graphics card by lighting the set once and projecting it back on the geometry."
     },
     {
+      "name": "build-cinematic-3d-showcase",
+      "section": "video-production",
+      "description": "Build an interactive 3D environment with a camera tour, then check the live lighting, reflections and controls in a browser."
+    },
+    {
       "name": "higgsfield-video-planning",
       "section": "video-production",
       "description": "Turn a video idea into a brief with timed action, reference roles, shot prompts and a production handoff."

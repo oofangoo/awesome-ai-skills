@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cinematic 3D Showcase"
+  short_description: "Build, light and test an interactive 3D scene in a browser"
+  default_prompt: "Use $build-cinematic-3d-showcase to create an original explorable WebGL scene with a camera tour. Inspect the opening view, a close-up and a second angle on desktop and mobile."
