@@ -102,6 +102,8 @@ Skills for running a social media channel as a series of small experiments. They
 
 - [Creative Director](https://github.com/smixs/creative-director-skill) - Generates campaign concepts with named creative methods, scores them and refines until they pass. By Serge Shima, CC BY 4.0.
 - [Digital Marketing Pro](https://github.com/indranilbanerjee/digital-marketing-pro) - A marketing plugin, used here for its video script and video packaging skills. By Indranil Banerjee, MIT.
+- [Personal Brand](https://github.com/arnabbagxd/brand-building-skills/tree/main/skills/personal-brand) - Defines a professional audience, a point of view and recurring topics for an individual. By Arnab Bag, MIT.
+- [Brand Voice](https://github.com/arnabbagxd/brand-building-skills/tree/main/skills/brand-voice) - Turns a brand’s personality into writing rules and examples for different channels. By Arnab Bag, MIT.
 
 ## Building skills
 
