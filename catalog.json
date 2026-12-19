@@ -26,6 +26,11 @@
   ],
   "extra": [
     {
+      "name": "plan-a-small-ad",
+      "section": "learn-and-spend",
+      "description": "Plan a small ad, set it up switched off, and read every setting back before the owner approves it."
+    },
+    {
       "name": "blender-render-without-gpu",
       "section": "video-production",
       "description": "Render a Blender shot on a computer without a graphics card by lighting the set once and projecting it back on the geometry."

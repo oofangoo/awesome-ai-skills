@@ -64,6 +64,7 @@ Skills for running a social media channel as a series of small experiments. They
 <!-- catalog:learn-and-spend -->
 - [measure](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/measure) - Read a post's numbers at the right age and record them honestly.
 - [paid-test](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/paid-test) - Spend a small ads budget as an experiment with a stop rule.
+- [plan-a-small-ad](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/plan-a-small-ad) - Plan a small ad, set it up switched off, and read every setting back before the owner approves it.
 - [weekly-review](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/weekly-review) - Close the week: read the results, update what works, rewrite the strategy, tell the owner.
 <!-- /catalog:learn-and-spend -->
 
@@ -117,6 +118,7 @@ Several skills in `skills/` rework ideas from these projects. Nothing was copied
 - [Social Media Skills](https://github.com/social-media-skills/skills) - Skills for hooks, packaging, scripts and studying what went viral. By Frank Heijdenrijk, MIT.
 - [Taste Skill](https://github.com/Leonxlnx/taste-skill) - References for spotting careless, generic writing and design. By Leonxlnx, MIT.
 - [Marketing Skills](https://github.com/coreyhaines31/marketingskills) - A wide set of marketing skills, from content strategy to paid tests. By Corey Haines, MIT.
+- [Advertising Skills](https://github.com/mbfinotti/advertising-skills) - Skills for paid ads, from budgets and audiences to creative test plans. By Maya-Beth Finotti, MIT.
 - [Better Writing](https://github.com/forjd/better-writing) - A clarity check for prose, with rules for quoting the line that fails. By Forjd, MIT.
 - [Higgsfield Skills](https://github.com/higgsfield-ai/skills) - Official skills for generating images and video with Higgsfield. By Higgsfield AI, MIT.
 - [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - An agent-driven video production system. Ideas only were taken. By OpenMontage, AGPL-3.0.
