@@ -6,6 +6,10 @@ example-prompt: This 12-second Blender scene takes three minutes a frame on my s
 
 # Render Blender animation without a graphics card
 
+## Works with
+
+Any AI model, in any agent app that can run commands and read and write files. Steps that say *look* need a model that can open images. If yours cannot, show those pictures to a person and wait for the answer; never guess.
+
 ## Use this when
 
 - Frames take a minute or more on the CPU, and there are hundreds.

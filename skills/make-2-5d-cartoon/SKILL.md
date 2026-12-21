@@ -13,6 +13,10 @@ example-prompt: Make a 12-second 2.5D cartoon short about the first earthquake
 
 Flat characters, real light. The set has depth, worn materials and one clear light. The characters stay drawings. The join between them is what makes the look, so check it at every step.
 
+## Works with
+
+Any AI model, in any agent app that can run commands and read and write files. Steps that say *look* need a model that can open images. If yours cannot, show those pictures to a person and wait for the answer; never guess. Steps that say *listen* need a person, or a model that takes sound.
+
 ## Before you start
 
 - **Tools:** Blender 5, ffmpeg, Node with Remotion, Whisper, Python. Optional: a Blender connector for the agent and a sound-effects tool. Sources and licences are in [references/tools.md](references/tools.md).
@@ -36,7 +40,7 @@ Flat characters, real light. The set has depth, worn materials and one clear lig
 
 ## House rules
 
-Copy these into the project's instruction file, with changes for the channel.
+Copy these into the project's instruction file, whatever your agent app calls it (often `AGENTS.md`), with changes for the channel.
 
 - 1080x1920 at 30 frames a second. Render at that size; never crop or enlarge the final.
 - Flat colour, thick dark outline, contact shadow under every character.

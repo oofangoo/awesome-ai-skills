@@ -8,6 +8,10 @@ example-prompt: Make a 10-minute pixel-art story recap with painted backgrounds 
 
 The painted plates give the scenes their richness, and the code gives the acting. A plate stays still, or pans slowly. Code draws the characters on every frame, so they stay on model and move on the exact word of the voice. The weak point is the join: feet on the floor. Check it on every plate.
 
+## Works with
+
+Any AI model, in any agent app that can run commands and read and write files. Steps that say *look* need a model that can open images. If yours cannot, show those pictures to a person and wait for the answer; never guess. Steps that say *listen* need a person, or a model that takes sound. The voice and the plates can come from any tool or person: the files are what counts.
+
 ## Before you start
 
 - **Tools:**
