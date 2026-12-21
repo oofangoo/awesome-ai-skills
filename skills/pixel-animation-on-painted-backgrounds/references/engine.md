@@ -11,7 +11,8 @@ out/timeline.json      made from the voice: lines, word times, caption chunks, c
 bg/<ID>.rgba           plates and layers (scripts/plate_import.py)
 pix/lib.mjs            480x270 frame, colours, dither, text; wraps pixelfx
 pix/bg.mjs             plate loader, pan and lift, coded stand-ins for missing plates
-pix/cast.mjs           characters drawn in code
+pix/figure_rig.mjs     draws shapes as pixels at any size (copy from scripts/)
+pix/cast.mjs           characters drawn in code (start from scripts/cast_starter.mjs)
 pix/common.mjs         floor table, P(), fy(), py(), cue(), name cards
 pix/scenes*.mjs        one function per scene name: (lt, dur, line) => draw
 pix/main.mjs           render(t), captions, --png stills, raw frames to stdout
@@ -25,6 +26,7 @@ pix/main.mjs           render(t), captions, --png stills, raw frames to stdout
 { "total": 599.2,
   "cards": [{ "part": "p1", "t0": 0.9, "t1": 4.5 }],
   "lines": [{ "id": "l001", "scene": "intro", "t0": 4.5, "end": 9.1, "dur": 4.2, "label": "1912",
+              "text": "Mara owes a debt, and she knows it.",
               "words": [["Mara", 4.62], ["owes", 5.01]],
               "subs": [{ "text": "Mara owes a debt,", "t0": 4.5, "t1": 6.0 }] }] }
 ```
@@ -55,7 +57,7 @@ Floors are textured bands, so a mirrored strip reads as more floor. Keep `lift` 
 
 ## Floor table (`common.mjs`)
 
-Scenes are written against one design feet line, `GY` (206 here). `P()` moves each figure to the current plate's real floor.
+Scenes are written against one design feet line, `GY` (206 here; pick one per project). A plate needs a row only when its floor differs. `P()` moves each figure to the current plate's real floor.
 
 ```js
 export const GY = 206;
@@ -89,7 +91,7 @@ export const P = (who, x, y, o = {}) => {
 - 55% water on the next 3 rows
 - 80% water below them
 
-Call `resetFloor()` at the top of `render(t)`. A full-frame still that replaces a scene also calls it.
+Call `resetFloor()` at the top of `render(t)`. A full-frame still that replaces a scene also calls it. Set the light and tint of the cast back to a default in the same place: a shot that draws no plate would otherwise keep the last plate's light.
 
 ## Name cards and cues
 
@@ -109,6 +111,40 @@ export const tag = (l, lt, names, NAME, ROLE, x, y) => nameTag(NAME, ROLE, x, y,
 
 The result: art in 4 px blocks, captions in 6 px blocks, and the captions sharp at any size.
 
+Between steps 1 and 2, darken a soft band behind the words. `rows` are the caption rows, `CW` x `CH` is 320x180, `OW` is 960, and `O32` is the 960x540 frame:
+
+```js
+const bw = Math.max(...rows.map((r) => p.measure(r, { font: "big" })[0])) / 2 + 12;
+const y0 = (CH - 12 - (rows.length - 1) * 10 - 5) * 3, y1 = (CH - 1) * 3;
+for (let y = y0; y < y1; y++) for (let x = Math.max(0, Math.round((CW / 2 - bw) * 3)); x < Math.min(OW, (CW / 2 + bw) * 3); x++) {
+  const e = Math.min(1, (bw * 3 - Math.abs(x - OW / 2)) / 36, (y - y0 + 1) / 9, (y1 - y) / 6);   // soft edges
+  const k = 1 - 0.55 * Math.max(0, e), i = y * OW + x, c = O32[i];
+  O32[i] = (0xff000000 | ((c >>> 16 & 255) * k) << 16 | ((c >>> 8 & 255) * k) << 8 | (c & 255) * k) >>> 0;
+}
+```
+
+A comma that does not read as a full stop (`FONTS` comes from pixelfx):
+
+```js
+FONTS.big.glyphs[","] = { w: 2, rows: ["..", "..", "..", "..", "##", ".#", "#."].map((r) => [...r].map((c) => c === "#")) };
+```
+
+## Effects that can start anywhere
+
+pixelfx effects keep their own state. This wrapper rebuilds an effect when time goes backwards and always moves it in the same steps, so a frame looks the same however you reach it. Tested on 244 pixelfx effects, played in order against jumped to.
+
+```js
+const FX = new Map(), STEP = 1 / 30;
+export function fx(key, mod, t, t0, opts = {}) {      // key: one per use; t0: when the effect starts
+  const n = Math.floor((t - t0) / STEP + 1e-6); if (n < 0) return;
+  let e = FX.get(key); if (!e || n < e.n) FX.set(key, e = { inst: createFx(mod, { ...opts }), n: 0 });
+  for (; e.n < n; e.n++) e.inst.update(STEP);
+  Object.assign(e.inst.options, { x: opts.x, y: opts.y });
+  if (!e.inst.done()) e.inst.draw(F);
+}
+export const reset = () => FX.clear();                // export it from main.mjs too
+```
+
 ## What the scripts expect from `main.mjs`
 
 - `node pix/main.mjs` writes raw RGBA frames at 960x540, 30 fps, to stdout. `--from A --to B` limits the range.
@@ -117,7 +153,7 @@ The result: art in 4 px blocks, captions in 6 px blocks, and the captions sharp 
   - `render(t)`, which returns the RGBA bytes
   - `OW`, `OH`
   - `ST`
-  - optionally `reset()`, to clear effect state before a random-access frame
+  - optionally `reset()`, to clear effect state before a random-access frame. `smoke.mjs` calls it before each frame
 
 ## Rules that keep renders identical
 
