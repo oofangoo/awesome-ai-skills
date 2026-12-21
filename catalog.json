@@ -41,6 +41,11 @@
       "description": "Build an interactive 3D environment with a camera tour, then check the live lighting, reflections and controls in a browser."
     },
     {
+      "name": "cpp-video-previs-and-compositing",
+      "section": "video-production",
+      "description": "Plan a shot with a rough C++ animation, guide the render, then fit 3D props and moving backgrounds to the footage and compare both cuts."
+    },
+    {
       "name": "higgsfield-video-planning",
       "section": "video-production",
       "description": "Turn a video idea into a brief with timed action, reference roles, shot prompts and a production handoff."
