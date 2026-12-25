@@ -17,6 +17,8 @@ Some skills in `skills/` use ideas from other people's public work. Each source 
 | [Tokyo Platform](https://github.com/norio/tokyo-platform) | norio, MIT | `render-hyperreal-3d` draws on the shared sun direction, water reflections and exposure checks | Independently written. No code or artwork copied |
 | [Meridian](https://github.com/oofangoo/Meridian) | Original project by oofangoo, no separate project licence stated | `build-cinematic-3d-showcase` uses the observatory as a worked example of an interactive environment | Generalized the camera, reflection and browser checks for other scenes. The helpers are original. No scene assets are bundled. |
 | [C++ video demonstration](https://www.youtube.com/watch?v=UYVDOcW9WvE) | Jay E / RoboNuggets, public video, no reuse licence assumed | `cpp-video-previs-and-compositing` uses the idea of blocking motion, rendering and finishing in code | Original C++ example, 3D cabin, local media host and shot checks. No footage, transcript or source code copied from the video. |
+| [gpt-image-bridge](https://github.com/oakplank/gpt-image-bridge) | oakplank, MIT | `chatgpt-images`: running `codex exec` so images use a ChatGPT subscription | New code. Images are read from the folder where Codex saves them. Background jobs, batches and reference images added |
+| [gptimage](https://github.com/Connected-Mate/gptimage) | Connected-Mate, MIT | `chatgpt-images`: reference images, never overwriting a file | New code. Direct calls to ChatGPT's private backend and handling of login tokens not taken |
 
 The two Higgsfield skills, `higgsfield-video-planning` and `higgsfield-video-production`, were written here. Higgsfield's name, documentation and terms belong to Higgsfield; its documentation is linked, not copied.
 

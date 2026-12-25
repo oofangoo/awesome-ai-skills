@@ -2,7 +2,7 @@
 
 > Reusable instruction packs that teach an AI agent how to do one job well.
 
-A skill is a folder with a `SKILL.md` file: when to use it, the steps, and the checks before calling the job done. This is the set I use day to day. Skills under [`skills/`](skills) are written here. Everything else links to its author, with the licence named.
+A skill is a folder with a `SKILL.md` file: when to use it, the steps, and the checks before calling the job done. This is the set I use day to day. Skills under [`skills/`](skills) and plugins under [`plugins/`](plugins) are written here. Everything else links to its author, with the licence named.
 
 ## Contents
 
@@ -49,6 +49,10 @@ Skills for running a social media channel as a series of small experiments. They
 - [script-short-video](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/script-short-video) - Write a short video beat by beat, so it works with the sound off.
 - [write-post](https://github.com/oofangoo/awesome-ai-skills/tree/main/skills/write-post) - Write a text or image post that is worth a stranger's time.
 <!-- /catalog:make -->
+
+This one is a plugin, because it needs a small program next to the skill:
+
+- [chatgpt-images](https://github.com/oofangoo/awesome-ai-skills/tree/main/plugins/chatgpt-images) - Generate and edit images with a ChatGPT subscription through the Codex CLI, with reference images and no API key.
 
 ### Check and ship
 

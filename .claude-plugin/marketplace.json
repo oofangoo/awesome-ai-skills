@@ -1,0 +1,12 @@
+{
+  "name": "awesome-ai-skills",
+  "description": "Plugins from the Awesome AI Skills list.",
+  "owner": { "name": "oofangoo" },
+  "plugins": [
+    {
+      "name": "chatgpt-images",
+      "source": "./plugins/chatgpt-images",
+      "description": "Generate and edit images with your ChatGPT subscription, through OpenAI's own Codex CLI. No API key."
+    }
+  ]
+}
