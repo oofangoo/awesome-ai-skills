@@ -1,0 +1,8 @@
+{
+  "name": "chatgpt-images",
+  "version": "0.1.0",
+  "description": "Generate and edit images with your ChatGPT subscription, through OpenAI's own Codex CLI. No API key.",
+  "author": { "name": "oofangoo" },
+  "license": "MIT",
+  "keywords": ["image", "chatgpt", "codex", "thumbnail", "illustration"]
+}
